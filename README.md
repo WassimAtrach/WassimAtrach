@@ -10,7 +10,8 @@
 - **Data:** SQL, Data Analysis, Data Science Fundamentals
 - **Management:** Agile, Scrum, Kanban
 
-### 🎯 Currently Looking For Opportunities in **Penetration Testing / Cyber Security** where I can apply my skills, grow professionally, and help improve system security.
+### 🎯 Currently Looking For Opportunities in:
+- **Penetration Testing / Cyber Security** where I can apply my skills, grow professionally, and help improve system security.
 
 ### ⚡ Fun Facts
 - 🐱 I have **7 cats**
