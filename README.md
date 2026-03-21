@@ -6,7 +6,7 @@
 ### 🛠 Skills
 
 - **Programming:** Python, Java, C++, C#, JavaScript
-- **Cybersecurity:** Penetration Testing, Vulnerability Assessment, Web Security, Security Fundamentals, Security & Compliance Awareness (GDPR, HIPAA)
+- **Cybersecurity:** Penetration Testing, Vulnerability Assessment, Web Security, Security Fundamentals, Security & Compliance Awareness (GDPR, ISO, HIPAA)
 - **Data:** SQL, Data Analysis, Data Science Fundamentals
 - **Management:** Agile, Scrum, Kanban
 
