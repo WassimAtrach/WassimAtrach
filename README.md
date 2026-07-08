@@ -11,7 +11,7 @@
 - **Management:** Agile, Scrum, Kanban
 
 ### 🎯 Currently Looking For Opportunities in:
-- **Penetration Testing / Cyber Security** where I can apply my skills, grow professionally, and help improve system security.
+- **Software Development (C# / .NET)** where I can build real-world, high-impact systems, grow into ASP.NET, and keep leveling up as a developer.
 
 ### ⚡ Fun Facts
 - 🐱 I have **7 cats**
