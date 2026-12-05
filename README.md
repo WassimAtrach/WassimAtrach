@@ -11,7 +11,8 @@
 - **Management:** Agile, Scrum, Kanban
 
 ### 🎯 Currently Looking For Opportunities in:
-- **Software Development (C# / .NET)** where I can build real-world, high-impact systems, grow into ASP.NET, and keep leveling up as a developer.
+Cybersecurity (Cloud & Application Security) where I can protect real-world, high-impact systems, grow into security engineering, and keep leveling up as a defender.
+
 
 ### ⚡ Fun Facts
 - 🐱 I have **7 cats**
