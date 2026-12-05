@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-- I'm a B.Sc. student in **Information Systems**, specializing in **Cyber Security**
+- I'm a B.Sc. graduate in **Information Systems**, specializing in **Cyber Security**
 - I have a Strong interest in **penetration testing, vulnerability analysis, and secure systems**
 
 ### 🛠 Skills
